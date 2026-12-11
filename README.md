@@ -17,3 +17,7 @@ Downloads for the AQE apps (main site aqemx.com; aqe.mx redirects there). Get th
 只从 aqemx.com 下载页或本页下载；AQE 不会通过邮件、短信或聊天发送安装包。
 
 本仓库只发布安装包，不含源代码。© 2026 AQE. All rights reserved.
+
+
+## 版本表 / Version table
+`versions.json`：各端客户端读取，用于热升级提示（min = 必须更新，latest = 提醒更新）。电脑客户端的自动升级清单在 `desktop/latest.json`（随带升级器的新版发布后加入）。

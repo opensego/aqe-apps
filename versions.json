@@ -1,0 +1,6 @@
+{
+  "_doc": "AQE 各端版本表（热升级用，所有客户端读取）。版本号按点分数字比较；读不到或格式不对时客户端什么都不做。min = 低于它必须更新（挡住页面）；latest = 低于它提醒一次。电脑端安装包的自动升级另走 desktop/latest.json（签名清单）。",
+  "ios": {"min": "1.0.0", "latest": "1.0.0", "url": ""},
+  "android": {"min": "1.0.0", "latest": "1.0.0", "url": "https://github.com/opensego/aqe-apps/releases/download/android-v1.0.0/AQE-android-1.0.0.apk", "sha256": "487810bfaa62769bcd973abbd8bdeef43654b02fa08e1093bf05797f6bda95fd"},
+  "desktop": {"min": "1.0.0", "latest": "1.1.0", "url": "https://github.com/opensego/aqe-apps/releases/tag/v1.1.0"}
+}
