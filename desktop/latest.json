@@ -1,0 +1,31 @@
+{
+  "version": "1.2.0",
+  "notes": "AQE 1.2.0: new logo, English base, Workbench window (Linux with the local agent), aqesi.com.",
+  "pub_date": "2026-12-23T11:33:02Z",
+  "platforms": {
+    "linux-x86_64-rpm": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRdFpOZEIrREhTUk1aQk5XenN0YUdNc01ITXVieUk1SVg4OXpNVlpyMnFpUmhSTHJsWUVOb2tDQ1Z4K21nWGF5NGlvMjRnejBqemJWNmVCa2NvRlI1NEhiQ1RxR1piOUFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDI1NTY3CWZpbGU6QVFFLTEuMi4wLTEueDg2XzY0LnJwbQl2ZXJzaW9uOjEuMi4wCnpabWViOTNEU0o0a05qZVZGNmdCQ2huNlBPekdvNFg3U21pR3ZVQzVyOXpVYm1mNUdPZGpuaURFMkFrbFpnNWljZ3p5ZEFPdGxwWmtLM09LV2JJVkRRPT0K",
+      "url": "https://github.com/opensego/aqe-apps/releases/download/v1.2.0/AQE-1.2.0-1.x86_64.rpm"
+    },
+    "linux-x86_64-appimage": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRdFpOZEIrREhTUk5WRHlxYlMxekg1SDk2QWZ1eXFHM2FzRGxaN3FQWW12c2lJa0lXVGkzcE9mbkl4dGpDVEdHMTgxa1p4MURmUm1yV2lYZG54bUU0R2lGbnZBKzlFZ0E4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDI1NTY3CWZpbGU6QVFFXzEuMi4wX2FtZDY0LkFwcEltYWdlCXZlcnNpb246MS4yLjAKRnk2dHkvYitqaGNOZDE3QlR3VVJYcktqOWFvR0tzKzFIS3BXWHRUMXNPRS9PUVRTNW5wRldKUkJhUCtndGw0YTVOUDBqemRhSHk4d0hNVVlNRjhrREE9PQo=",
+      "url": "https://github.com/opensego/aqe-apps/releases/download/v1.2.0/AQE_1.2.0_amd64.AppImage"
+    },
+    "linux-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRdFpOZEIrREhTUk5WRHlxYlMxekg1SDk2QWZ1eXFHM2FzRGxaN3FQWW12c2lJa0lXVGkzcE9mbkl4dGpDVEdHMTgxa1p4MURmUm1yV2lYZG54bUU0R2lGbnZBKzlFZ0E4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDI1NTY3CWZpbGU6QVFFXzEuMi4wX2FtZDY0LkFwcEltYWdlCXZlcnNpb246MS4yLjAKRnk2dHkvYitqaGNOZDE3QlR3VVJYcktqOWFvR0tzKzFIS3BXWHRUMXNPRS9PUVRTNW5wRldKUkJhUCtndGw0YTVOUDBqemRhSHk4d0hNVVlNRjhrREE9PQo=",
+      "url": "https://github.com/opensego/aqe-apps/releases/download/v1.2.0/AQE_1.2.0_amd64.AppImage"
+    },
+    "linux-x86_64-deb": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRdFpOZEIrREhTUkhnWDNrV052T0g3dGd6V0xRNGEyY2toNFg1dTFXTi9DcjV0Q0N2bFBJaVNwK1BubWdOVWlmVTlWMXU2RVVRWEJuZG9ESEY5YTdCTDhqTDFkYjgxUkFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDI1NTY3CWZpbGU6QVFFXzEuMi4wX2FtZDY0LmRlYgl2ZXJzaW9uOjEuMi4wCnJKSm45eGNHSUYwWWk5VjVqMXBDWE9maGtVczJsT2hONXNmRzA5UXJVaXQvSzVXaEVXNk1FdXhmZ2drcFdvd1MzSUoya1MveStJRnJMNFhBREd3bENRPT0K",
+      "url": "https://github.com/opensego/aqe-apps/releases/download/v1.2.0/AQE_1.2.0_amd64.deb"
+    },
+    "windows-x86_64-nsis": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRdFpOZEIrREhTUkxZZjJwblE2VWl0M3d1NExERlFGcExDTVJYNjZtNXhaMC8wQ1FqSllkdHIyc0JNeHY1VUNvQ0pBRSswQVVvb3dmTy9kdFloYkpFaFZTWi9ReitPUWdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDI1MzA5CWZpbGU6QVFFXzEuMi4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjIuMAozSG1mYWdTbWMwMU01ZHVKNnJwM1JYaENIQm1UTnRObHl5dXp4S0EzYXRoaEZ3UEhYd3BmRzJacFVOL3ptMWpEelRhaERzR01OekFlVlhHTjBmMnhCUT09Cg==",
+      "url": "https://github.com/opensego/aqe-apps/releases/download/v1.2.0/AQE_1.2.0_x64-setup.exe"
+    },
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRdFpOZEIrREhTUkxZZjJwblE2VWl0M3d1NExERlFGcExDTVJYNjZtNXhaMC8wQ1FqSllkdHIyc0JNeHY1VUNvQ0pBRSswQVVvb3dmTy9kdFloYkpFaFZTWi9ReitPUWdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDI1MzA5CWZpbGU6QVFFXzEuMi4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjIuMAozSG1mYWdTbWMwMU01ZHVKNnJwM1JYaENIQm1UTnRObHl5dXp4S0EzYXRoaEZ3UEhYd3BmRzJacFVOL3ptMWpEelRhaERzR01OekFlVlhHTjBmMnhCUT09Cg==",
+      "url": "https://github.com/opensego/aqe-apps/releases/download/v1.2.0/AQE_1.2.0_x64-setup.exe"
+    }
+  }
+}
