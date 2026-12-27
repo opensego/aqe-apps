@@ -1,8 +1,8 @@
 # AQE apps
 
-AQE 客户端安装包的发布页。请从 **https://aqesi.com/?view=download** 下载（会按你的系统推荐安装包），或本仓库的 [Releases](../../releases/latest)。
+AQE 客户端安装包的发布页。请从 **https://aqesi.com/download** 下载（会按你的系统推荐安装包），或本仓库的 [Releases](../../releases/latest)。
 
-Downloads for the AQE apps (aqesi.com). Get them at **https://aqesi.com/?view=download** or from [Releases](../../releases/latest).
+Downloads for the AQE apps (aqesi.com). Get them at **https://aqesi.com/download** or from [Releases](../../releases/latest).
 
 | 平台 Platform | 安装包 Package |
 |---|---|
