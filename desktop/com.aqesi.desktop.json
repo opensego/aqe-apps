@@ -1,47 +1,47 @@
 {
-  "version": "5.0.790",
-  "notes": "AQE 5.0.790: today's look, Workbench on every system / 界面更新，三个系统都有电脑工作台",
-  "pub_date": "2026-12-27T01:10:27Z",
+  "version": "5.0.1002",
+  "notes": "AQE 5.0.1002: thirteen studio programs and local speech, working on this computer. AQE asks once before it downloads them. / 13 个制作程序和本地语音，在这台电脑上直接做；下载前先问 1 次。",
+  "pub_date": "2026-12-30T15:24:40Z",
   "platforms": {
-    "linux-x86_64-rpm": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUT1ArNE5SRGZUK1oyNlJVeHU3WWc1WTJOaUxYOStGeWxtSm5Wa1hOR1NKU3o2UHgyV3VYR1BtL3J6KzFCK1NxL0cwa3JuRU5EWkVzK1FmMUZIU3VjRi9kZVBQak94eHdnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzMwOTA0CWZpbGU6QVFFLTUuMC43OTAtMS54ODZfNjQucnBtCXZlcnNpb246NS4wLjc5MAorTzVGdEJaenFjbTJ1VkljRU5aR0lHRUViWWkvVzFHV3BCYXdmMTVHL2RKMy9PRHlEbG4wdGMwQWRkU0VDK0VWQm9IVlpRME9jSS9qRm1XWXRYRmJCdz09Cg==",
-      "url": "https://github.com/opensego/aqe-apps/releases/download/v5.0.790/AQE-5.0.790-1.x86_64.rpm"
-    },
     "darwin-aarch64-app": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUT1ArNE5SRGZUK1N0ajVtZWhCRTVOQUZJdlByQjFpNm43ZGFsSC9idVp4L2p3b3NXOXFvL0RNenpSUURYK0FyQ0wzVTdhT3VCbTdZUS95bGJKZi9wSk9NLy9jTjMrUGdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzMxNjk4CWZpbGU6QVFFLmFwcC50YXIuZ3oKNzhiY2Z5bElWbnNMY2t2VE9CVlVMOGdVK2VSL1MrNU1qNW9BcVgwNldXMVZGYUN3RDhvUUMrbkZpY3RuU1Axcy94aDR6MzQ2VmFRSkxOVmlpbW9kQWc9PQo=",
-      "url": "https://github.com/opensego/aqe-apps/releases/download/v5.0.790/AQE.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUT1ArNE5SRGZUK1NuWVRXTUJDRklhbzNyT0NlTytEL2pJc2dMNTJTcldZMFdWcW85aXZqMml6NXpnRDR3TDREN2NwMDhBSU1TaEVGeFVUSkdLV2RqK0x6aEp6R2s2Tnd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjQ0MjY1CWZpbGU6QVFFLmFwcC50YXIuZ3oKK25Kc01kRHI0RjB5bDdSblE2bCtZQkUzNnAxVDR3eE0zeEdVazhIY2pqeUpYRVk3eG9GWnJJbEpCL1VISjN3cE4weTM3Sm9oWjd2RVZLcVJ2dFI0Qmc9PQo=",
+      "url": "https://github.com/opensego/aqe-apps/releases/download/v5.0.1002/AQE.app.tar.gz"
     },
     "darwin-x86_64-app": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUT1ArNE5SRGZUK1N0ajVtZWhCRTVOQUZJdlByQjFpNm43ZGFsSC9idVp4L2p3b3NXOXFvL0RNenpSUURYK0FyQ0wzVTdhT3VCbTdZUS95bGJKZi9wSk9NLy9jTjMrUGdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzMxNjk4CWZpbGU6QVFFLmFwcC50YXIuZ3oKNzhiY2Z5bElWbnNMY2t2VE9CVlVMOGdVK2VSL1MrNU1qNW9BcVgwNldXMVZGYUN3RDhvUUMrbkZpY3RuU1Axcy94aDR6MzQ2VmFRSkxOVmlpbW9kQWc9PQo=",
-      "url": "https://github.com/opensego/aqe-apps/releases/download/v5.0.790/AQE.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUT1ArNE5SRGZUK1NuWVRXTUJDRklhbzNyT0NlTytEL2pJc2dMNTJTcldZMFdWcW85aXZqMml6NXpnRDR3TDREN2NwMDhBSU1TaEVGeFVUSkdLV2RqK0x6aEp6R2s2Tnd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjQ0MjY1CWZpbGU6QVFFLmFwcC50YXIuZ3oKK25Kc01kRHI0RjB5bDdSblE2bCtZQkUzNnAxVDR3eE0zeEdVazhIY2pqeUpYRVk3eG9GWnJJbEpCL1VISjN3cE4weTM3Sm9oWjd2RVZLcVJ2dFI0Qmc9PQo=",
+      "url": "https://github.com/opensego/aqe-apps/releases/download/v5.0.1002/AQE.app.tar.gz"
     },
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUT1ArNE5SRGZUK1N0ajVtZWhCRTVOQUZJdlByQjFpNm43ZGFsSC9idVp4L2p3b3NXOXFvL0RNenpSUURYK0FyQ0wzVTdhT3VCbTdZUS95bGJKZi9wSk9NLy9jTjMrUGdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzMxNjk4CWZpbGU6QVFFLmFwcC50YXIuZ3oKNzhiY2Z5bElWbnNMY2t2VE9CVlVMOGdVK2VSL1MrNU1qNW9BcVgwNldXMVZGYUN3RDhvUUMrbkZpY3RuU1Axcy94aDR6MzQ2VmFRSkxOVmlpbW9kQWc9PQo=",
-      "url": "https://github.com/opensego/aqe-apps/releases/download/v5.0.790/AQE.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUT1ArNE5SRGZUK1NuWVRXTUJDRklhbzNyT0NlTytEL2pJc2dMNTJTcldZMFdWcW85aXZqMml6NXpnRDR3TDREN2NwMDhBSU1TaEVGeFVUSkdLV2RqK0x6aEp6R2s2Tnd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjQ0MjY1CWZpbGU6QVFFLmFwcC50YXIuZ3oKK25Kc01kRHI0RjB5bDdSblE2bCtZQkUzNnAxVDR3eE0zeEdVazhIY2pqeUpYRVk3eG9GWnJJbEpCL1VISjN3cE4weTM3Sm9oWjd2RVZLcVJ2dFI0Qmc9PQo=",
+      "url": "https://github.com/opensego/aqe-apps/releases/download/v5.0.1002/AQE.app.tar.gz"
     },
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUT1ArNE5SRGZUK1N0ajVtZWhCRTVOQUZJdlByQjFpNm43ZGFsSC9idVp4L2p3b3NXOXFvL0RNenpSUURYK0FyQ0wzVTdhT3VCbTdZUS95bGJKZi9wSk9NLy9jTjMrUGdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzMxNjk4CWZpbGU6QVFFLmFwcC50YXIuZ3oKNzhiY2Z5bElWbnNMY2t2VE9CVlVMOGdVK2VSL1MrNU1qNW9BcVgwNldXMVZGYUN3RDhvUUMrbkZpY3RuU1Axcy94aDR6MzQ2VmFRSkxOVmlpbW9kQWc9PQo=",
-      "url": "https://github.com/opensego/aqe-apps/releases/download/v5.0.790/AQE.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUT1ArNE5SRGZUK1NuWVRXTUJDRklhbzNyT0NlTytEL2pJc2dMNTJTcldZMFdWcW85aXZqMml6NXpnRDR3TDREN2NwMDhBSU1TaEVGeFVUSkdLV2RqK0x6aEp6R2s2Tnd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjQ0MjY1CWZpbGU6QVFFLmFwcC50YXIuZ3oKK25Kc01kRHI0RjB5bDdSblE2bCtZQkUzNnAxVDR3eE0zeEdVazhIY2pqeUpYRVk3eG9GWnJJbEpCL1VISjN3cE4weTM3Sm9oWjd2RVZLcVJ2dFI0Qmc9PQo=",
+      "url": "https://github.com/opensego/aqe-apps/releases/download/v5.0.1002/AQE.app.tar.gz"
     },
     "linux-x86_64-appimage": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUT1ArNE5SRGZUK1hTT1o4eWpLU0dKWGpVV0dQVlh6QjQ3QVRkTGlHZHlvVzZqOHVrVFhGanFKcUJndVU4MFBjTGlMWVoyOUxLZGVVRkExV1BNSUNJNXREd2xveFR5SFFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzMwOTA0CWZpbGU6QVFFXzUuMC43OTBfYW1kNjQuQXBwSW1hZ2UJdmVyc2lvbjo1LjAuNzkwCnhoTEsxcVRTYnB3YTRhTWJIZElCUnJab3ZzRFE2VnNUdFNzYkpQdFdiaDVXZC9KaXFuSVlCWlZHb21uaFRycDVwSFZJak51djVkaGFLSzdjN0w5WkNnPT0K",
-      "url": "https://github.com/opensego/aqe-apps/releases/download/v5.0.790/AQE_5.0.790_amd64.AppImage"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUT1ArNE5SRGZUK2RaTFpqYVN5VE4yK0JoN1ZXaFZLM2h6SVdXOEhMV1JISTBpSmhWaXJHUE5jczYwNlpDVHJXVGduSEdKREJxN1RmdlpPUENGTmhKT2JyOTE5UWF3OGdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjQzODQ2CWZpbGU6QVFFXzUuMC4xMDAyX2FtZDY0LkFwcEltYWdlCjIxbHBFQXlkUmd1TTZjbzR6QTRQcDlaUzQvVjFSWHVEK2JwYlJ4cFZkbWZtL3hJRXJVQmpTU1Y5V0o0dkhkeWRtWkFUOWRWcGlsNVJOakF4RUdyTER3PT0K",
+      "url": "https://github.com/opensego/aqe-apps/releases/download/v5.0.1002/AQE_5.0.1002_amd64.AppImage"
     },
     "linux-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUT1ArNE5SRGZUK1hTT1o4eWpLU0dKWGpVV0dQVlh6QjQ3QVRkTGlHZHlvVzZqOHVrVFhGanFKcUJndVU4MFBjTGlMWVoyOUxLZGVVRkExV1BNSUNJNXREd2xveFR5SFFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzMwOTA0CWZpbGU6QVFFXzUuMC43OTBfYW1kNjQuQXBwSW1hZ2UJdmVyc2lvbjo1LjAuNzkwCnhoTEsxcVRTYnB3YTRhTWJIZElCUnJab3ZzRFE2VnNUdFNzYkpQdFdiaDVXZC9KaXFuSVlCWlZHb21uaFRycDVwSFZJak51djVkaGFLSzdjN0w5WkNnPT0K",
-      "url": "https://github.com/opensego/aqe-apps/releases/download/v5.0.790/AQE_5.0.790_amd64.AppImage"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUT1ArNE5SRGZUK2RaTFpqYVN5VE4yK0JoN1ZXaFZLM2h6SVdXOEhMV1JISTBpSmhWaXJHUE5jczYwNlpDVHJXVGduSEdKREJxN1RmdlpPUENGTmhKT2JyOTE5UWF3OGdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjQzODQ2CWZpbGU6QVFFXzUuMC4xMDAyX2FtZDY0LkFwcEltYWdlCjIxbHBFQXlkUmd1TTZjbzR6QTRQcDlaUzQvVjFSWHVEK2JwYlJ4cFZkbWZtL3hJRXJVQmpTU1Y5V0o0dkhkeWRtWkFUOWRWcGlsNVJOakF4RUdyTER3PT0K",
+      "url": "https://github.com/opensego/aqe-apps/releases/download/v5.0.1002/AQE_5.0.1002_amd64.AppImage"
+    },
+    "linux-x86_64-rpm": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUT1ArNE5SRGZUK1ZNNlZSRWgyOXJTNDJ6UGUxN2pUelBwUUliUUpqbkRpSnBGSTJzdjFzKzFid3VzNUlmanROYm5wUWg5Sk1JVVJpRzRiYXgzb1RUYzMyM3Z6Qm9KWGdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjQzODQ3CWZpbGU6dXBkYXRlLUFRRS01LjAuMTAwMi0xLng4Nl82NC5ycG0KMHJjRlJSSFdsUkJTNE9uRFRhRlg3VkpJckt2aHRnakNyUXJFSlhiaUVUdXhvSjdXc1NvcmVjSkRabUtGczJRVXhjNFEyNG1jZXRmMFRRMjRqTHNCQVE9PQo=",
+      "url": "https://github.com/opensego/aqe-apps/releases/download/v5.0.1002/update-AQE-5.0.1002-1.x86_64.rpm"
     },
     "linux-x86_64-deb": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUT1ArNE5SRGZUK1d1cW9rTmUxSW1qTFRTaElsalFZbFF4bEJIbTNLL29IMWtuNkRqaWJsbkxNR3g1R3FVeWEwWkRRZG8raXZldS9McU05Ymo2ejVFV1haeFZ4MG4yZGdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzMwOTA0CWZpbGU6QVFFXzUuMC43OTBfYW1kNjQuZGViCXZlcnNpb246NS4wLjc5MApRRkVRbkpEOXV5THF1a01xaFN4NU5abzJUZHJSeUpZRUYvMDZacmRVOVpmZzJ2VjlNQjIyQkxIdHRrUjlXMEY1cklWV0g3WnlaclByL3dvakVUb1FCUT09Cg==",
-      "url": "https://github.com/opensego/aqe-apps/releases/download/v5.0.790/AQE_5.0.790_amd64.deb"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUT1ArNE5SRGZUK1c4RktJQlFsRFZiakpNdUtVY1RJQ3hsM0FxMGVLbkpWT2IwaUZiNXVjQ3QrOXhrNzdHbFcwczc1cWZZeVJuRkRsU2Q5Ylpyc3JuVFNJVERYUXVwNUFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjQzODQ2CWZpbGU6dXBkYXRlLUFRRV81LjAuMTAwMl9hbWQ2NC5kZWIKK2h5RXRSZG9OZEJ3THlEK3VEendxY0k3OHE2YStRME90Z21XYjZuVzA3cWZCZWw0blh3Sk1VSi81TlN6d0wxdmFhcXBOMU53YmVYZkxqMS84MTBGQlE9PQo=",
+      "url": "https://github.com/opensego/aqe-apps/releases/download/v5.0.1002/update-AQE_5.0.1002_amd64.deb"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUT1ArNE5SRGZUK2RBcWk1YWNMWTlXZmtTdmRtZERxK2ZhR3NjSi8wdFQyWkpFTjJ3Ylh2NVFJRytBNkU0NmdMREZIakZJallRMkdqZi9sazk5cWNNTkRvODJZNFV6d1FFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzMzODIwCWZpbGU6QVFFXzUuMC43OTBfeDY0LXNldHVwLmV4ZQpmaFAxbVVMTDN5bG5TVENJZVZDL0hnVTgrSUFDK0xXcytZUXRodlQxNm16NXBYTkhGU3FjdWhzc25OMkhVTTFJd1VDY1EybGVJNm5uMXljTDM1OU1Bdz09Cg==",
-      "url": "https://github.com/opensego/aqe-apps/releases/download/v5.0.790/AQE_5.0.790_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUT1ArNE5SRGZUK1pnd00rRkF1YU5nNjJzRWZqdFp3ZjgvcXJFMkI5Y1VaUW1pK1ByYWRKQmpLUjJpNUdUenp2UkxMT2xSc1hZRlBpcE9pNjJlL24wN3krb2tpc0QvSlFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjQ0MjY0CWZpbGU6dXBkYXRlLUFRRV81LjAuMTAwMl94NjQtc2V0dXAuZXhlCmRObFRmbzViV1ArVUJmenRuMmhBS1pEeFFqRzl1TkY5Ukg0cDMzYk1pd09xR2JaaTh5OHlncDRBckNiWkVlZFZhaFpodEtZaFhwbEMzWVp6UkQ0dEFRPT0K",
+      "url": "https://github.com/opensego/aqe-apps/releases/download/v5.0.1002/update-AQE_5.0.1002_x64-setup.exe"
     },
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUT1ArNE5SRGZUK2RBcWk1YWNMWTlXZmtTdmRtZERxK2ZhR3NjSi8wdFQyWkpFTjJ3Ylh2NVFJRytBNkU0NmdMREZIakZJallRMkdqZi9sazk5cWNNTkRvODJZNFV6d1FFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzMzODIwCWZpbGU6QVFFXzUuMC43OTBfeDY0LXNldHVwLmV4ZQpmaFAxbVVMTDN5bG5TVENJZVZDL0hnVTgrSUFDK0xXcytZUXRodlQxNm16NXBYTkhGU3FjdWhzc25OMkhVTTFJd1VDY1EybGVJNm5uMXljTDM1OU1Bdz09Cg==",
-      "url": "https://github.com/opensego/aqe-apps/releases/download/v5.0.790/AQE_5.0.790_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUT1ArNE5SRGZUK1pnd00rRkF1YU5nNjJzRWZqdFp3ZjgvcXJFMkI5Y1VaUW1pK1ByYWRKQmpLUjJpNUdUenp2UkxMT2xSc1hZRlBpcE9pNjJlL24wN3krb2tpc0QvSlFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjQ0MjY0CWZpbGU6dXBkYXRlLUFRRV81LjAuMTAwMl94NjQtc2V0dXAuZXhlCmRObFRmbzViV1ArVUJmenRuMmhBS1pEeFFqRzl1TkY5Ukg0cDMzYk1pd09xR2JaaTh5OHlncDRBckNiWkVlZFZhaFpodEtZaFhwbEMzWVp6UkQ0dEFRPT0K",
+      "url": "https://github.com/opensego/aqe-apps/releases/download/v5.0.1002/update-AQE_5.0.1002_x64-setup.exe"
     }
   }
 }
