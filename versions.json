@@ -3,5 +3,5 @@
   "ios": {"min": "1.0.0", "latest": "1.0.0", "url": ""},
   "android": {"min": "1.0.0", "latest": "1.1.0", "url": "https://github.com/opensego/aqe-apps/releases/download/android-v1.1.0/AQE-android-1.1.0.apk", "sha256": "1a49c7b7bef30233fb1df69675a11c10d02ebbe0f08959235997f3674a7a3b79"},
   "com.aqesi.app": {"min": "5.0.0", "latest": "5.0.1038", "url": "https://github.com/opensego/aqe-apps/releases/download/android-v5.0.1038/AQE-android-5.0.1038.apk", "sha256": "99b927f3814a49850a425dae3737bf6ea934a1bf6dcacb64f5b682cd40a8030b", "size": 69426582},
-  "desktop": {"min": "1.0.0", "latest": "5.0.1002", "url": "https://github.com/opensego/aqe-apps/releases/tag/v5.0.1002"}
+  "desktop": {"min": "1.0.0", "latest": "5.0.1117", "url": "https://github.com/opensego/aqe-apps/releases/tag/v5.0.1117"}
 }
