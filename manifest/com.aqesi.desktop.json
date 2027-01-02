@@ -1,0 +1,47 @@
+{
+  "version": "5.0.1117",
+  "notes": "AQE 5.0.1117: new, AQE Fleet. Several coding agents work side by side in your own project folders, and ask before they act. AQE asks once before it downloads it. / 新增 AQE Fleet：几个写程序的智能体在你自己的项目文件夹里同时干活，动手前先问你；下载前先问 1 次。",
+  "pub_date": "2027-01-02T17:08:16Z",
+  "platforms": {
+    "darwin-aarch64-app": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUT1ArNE5SRGZUK1JjSitzQTY2OUt0emVralhmS2N6TVQvZy9ocTI0cGxuS0xiR0tZMW14MHRJeWdJYmhSNFJOQnFURmlWbkhlMjVteFAvNmVFaHdaVHlMdEdFYTFXREE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4OTA5NjkwCWZpbGU6QVFFLmFwcC50YXIuZ3oKVXhhblgrdWkzYWw0UkcxNjVhY2xUeDdQSlQvYktuRGtqTlFUQnFRKzBmbk5ycE9UaW0zdm1keXlUYTZEMnVzc1FQczI1bGNCS1czbFlYMjBSTE1JQUE9PQo=",
+      "url": "https://github.com/opensego/aqe-apps/releases/download/v5.0.1117/AQE.app.tar.gz"
+    },
+    "darwin-x86_64-app": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUT1ArNE5SRGZUK1JjSitzQTY2OUt0emVralhmS2N6TVQvZy9ocTI0cGxuS0xiR0tZMW14MHRJeWdJYmhSNFJOQnFURmlWbkhlMjVteFAvNmVFaHdaVHlMdEdFYTFXREE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4OTA5NjkwCWZpbGU6QVFFLmFwcC50YXIuZ3oKVXhhblgrdWkzYWw0UkcxNjVhY2xUeDdQSlQvYktuRGtqTlFUQnFRKzBmbk5ycE9UaW0zdm1keXlUYTZEMnVzc1FQczI1bGNCS1czbFlYMjBSTE1JQUE9PQo=",
+      "url": "https://github.com/opensego/aqe-apps/releases/download/v5.0.1117/AQE.app.tar.gz"
+    },
+    "darwin-aarch64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUT1ArNE5SRGZUK1JjSitzQTY2OUt0emVralhmS2N6TVQvZy9ocTI0cGxuS0xiR0tZMW14MHRJeWdJYmhSNFJOQnFURmlWbkhlMjVteFAvNmVFaHdaVHlMdEdFYTFXREE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4OTA5NjkwCWZpbGU6QVFFLmFwcC50YXIuZ3oKVXhhblgrdWkzYWw0UkcxNjVhY2xUeDdQSlQvYktuRGtqTlFUQnFRKzBmbk5ycE9UaW0zdm1keXlUYTZEMnVzc1FQczI1bGNCS1czbFlYMjBSTE1JQUE9PQo=",
+      "url": "https://github.com/opensego/aqe-apps/releases/download/v5.0.1117/AQE.app.tar.gz"
+    },
+    "darwin-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUT1ArNE5SRGZUK1JjSitzQTY2OUt0emVralhmS2N6TVQvZy9ocTI0cGxuS0xiR0tZMW14MHRJeWdJYmhSNFJOQnFURmlWbkhlMjVteFAvNmVFaHdaVHlMdEdFYTFXREE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4OTA5NjkwCWZpbGU6QVFFLmFwcC50YXIuZ3oKVXhhblgrdWkzYWw0UkcxNjVhY2xUeDdQSlQvYktuRGtqTlFUQnFRKzBmbk5ycE9UaW0zdm1keXlUYTZEMnVzc1FQczI1bGNCS1czbFlYMjBSTE1JQUE9PQo=",
+      "url": "https://github.com/opensego/aqe-apps/releases/download/v5.0.1117/AQE.app.tar.gz"
+    },
+    "linux-x86_64-appimage": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUT1ArNE5SRGZUK1pkd1BWWE9HVmErRFNzN0RMNm5ValFnMlcrS1J1M2t4SGJPMDVwSUtYVElQd0d5NEpZVFp4NHg3QTNUMFlLVXJIb1BldzNING5BNjRFM2p3UmpGWFFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4OTA5MDI5CWZpbGU6QVFFXzUuMC4xMTE3X2FtZDY0LkFwcEltYWdlCkJhS3FvL1ZMVkUyZGpwdDlNdWYyNC9PMG00QmRqelR0ckJNM2xUWXJZWDNhdEpWa1BRR3grb00xR1U3eEpxelp6Ri8rdVp0QmE1UXpiKy9seXBydkNRPT0K",
+      "url": "https://github.com/opensego/aqe-apps/releases/download/v5.0.1117/AQE_5.0.1117_amd64.AppImage"
+    },
+    "linux-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUT1ArNE5SRGZUK1pkd1BWWE9HVmErRFNzN0RMNm5ValFnMlcrS1J1M2t4SGJPMDVwSUtYVElQd0d5NEpZVFp4NHg3QTNUMFlLVXJIb1BldzNING5BNjRFM2p3UmpGWFFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4OTA5MDI5CWZpbGU6QVFFXzUuMC4xMTE3X2FtZDY0LkFwcEltYWdlCkJhS3FvL1ZMVkUyZGpwdDlNdWYyNC9PMG00QmRqelR0ckJNM2xUWXJZWDNhdEpWa1BRR3grb00xR1U3eEpxelp6Ri8rdVp0QmE1UXpiKy9seXBydkNRPT0K",
+      "url": "https://github.com/opensego/aqe-apps/releases/download/v5.0.1117/AQE_5.0.1117_amd64.AppImage"
+    },
+    "linux-x86_64-rpm": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUT1ArNE5SRGZUK1NVZmwzZmc1UnFxa3NFM0x2ZlhkeUV0UUo4eTFoQ2hUdGlsd05tS0xIUHZQbytrWUNFaUI0VklreDhNa0hqd0oxa1psUVgwOHczc1BjN21hOEpVTlE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4OTA5MDMwCWZpbGU6dXBkYXRlLUFRRS01LjAuMTExNy0xLng4Nl82NC5ycG0KU1ZBVXBhc1JhUjNjb3lYcytjdndScUY1WnZzeDhYU3VpZ3JES1JUTHZpcitKY3RwaHdLcXlIUlJ4bDdNRWZZbmx2REtuK3pzNjFtaTJWTGloZGdSQkE9PQo=",
+      "url": "https://github.com/opensego/aqe-apps/releases/download/v5.0.1117/update-AQE-5.0.1117-1.x86_64.rpm"
+    },
+    "linux-x86_64-deb": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUT1ArNE5SRGZUK1piSXVoZ05VelFWOXlEQTFOdXU1QVdtNTF5NlBheldSOWtSektiU3NnS2NZM282aUdYenVIY3M3dzBYYnVIRGVucGxHL0FrQ0hxSDl0Q3k4aE9NOGc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4OTA5MDMwCWZpbGU6dXBkYXRlLUFRRV81LjAuMTExN19hbWQ2NC5kZWIKaW9ZM2tRUGROc254WlVpZjZNV3pQbmdESDd1R2d5SytWK0xDQTJEVEpjT0FqRXlsVGRHbVhpbWVhOGN1VDVZN2tyand4MHhUdWRKWG96YjUwOSsyQWc9PQo=",
+      "url": "https://github.com/opensego/aqe-apps/releases/download/v5.0.1117/update-AQE_5.0.1117_amd64.deb"
+    },
+    "windows-x86_64-nsis": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUT1ArNE5SRGZUK2NzSFVIOFZOcTU4Mk14YlhZclNNSmJiaG9JU2pqdTluSHFrT0hoNDMxa05sUVBITHg0YTNVeThWODB4WnFtWkY5M1krd01wL0lDZ2pMQk5RMnZJTXdnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4OTA5NjkwCWZpbGU6dXBkYXRlLUFRRV81LjAuMTExN194NjQtc2V0dXAuZXhlCm1FNXhSdnIvWHgvTjN2bjNXdUgxYWMxK3lhNEZBUXo2bmorN1R0cElaWGZla0xSL3pBVG0rcldOYkdKY3MxcGFORUJDWFFVbFN3OHg2b3FZT2pIZ0NRPT0K",
+      "url": "https://github.com/opensego/aqe-apps/releases/download/v5.0.1117/update-AQE_5.0.1117_x64-setup.exe"
+    },
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUT1ArNE5SRGZUK2NzSFVIOFZOcTU4Mk14YlhZclNNSmJiaG9JU2pqdTluSHFrT0hoNDMxa05sUVBITHg0YTNVeThWODB4WnFtWkY5M1krd01wL0lDZ2pMQk5RMnZJTXdnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4OTA5NjkwCWZpbGU6dXBkYXRlLUFRRV81LjAuMTExN194NjQtc2V0dXAuZXhlCm1FNXhSdnIvWHgvTjN2bjNXdUgxYWMxK3lhNEZBUXo2bmorN1R0cElaWGZla0xSL3pBVG0rcldOYkdKY3MxcGFORUJDWFFVbFN3OHg2b3FZT2pIZ0NRPT0K",
+      "url": "https://github.com/opensego/aqe-apps/releases/download/v5.0.1117/update-AQE_5.0.1117_x64-setup.exe"
+    }
+  }
+}
